@@ -10,6 +10,7 @@ Data architect with a background in accounting. I build Power BI, Microsoft Fabr
 | --- | --- |
 | [fabric-medallion-platform](https://github.com/ValberARS/fabric-medallion-platform) | One governed number from SQL Server to Teams: metadata-driven lakehouse, Direct Lake models, a Fabric App, Power Apps, approvals and a Copilot Studio agent |
 | [power-bi-ibcs-month-end-close](https://github.com/ValberARS/power-bi-ibcs-month-end-close) | A closing pack for finance in Power BI: P&L, forecast and branches with IBCS notation. Download it and open it in Desktop, no data source needed |
+| [fabric-mirroring-column-security](https://github.com/ValberARS/fabric-mirroring-column-security) | A test you can repeat: column permissions and masks in SQL Server do not follow the data into Fabric mirroring, and what to do instead |
 
 ## What I work with
 
